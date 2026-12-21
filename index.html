@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>My tasks</h1>
+      <p>Plan it, do it, tick it off.</p>
+    </header>
+
+    <ul class="stats">
+      <li><strong id="total">0</strong> Total</li>
+      <li><strong id="completed">0</strong> Completed</li>
+      <li><strong id="pending">0</strong> Pending</li>
+    </ul>
+    <progress id="progress" max="1" value="0" aria-label="Completion progress"></progress>
+
+    <div class="add-row">
+      <input id="task-input" type="text" maxlength="200" placeholder="What needs doing?" aria-label="New task">
+      <button id="add-btn" type="button">Add task</button>
+    </div>
+    <p id="message" class="message" role="alert"></p>
+
+    <nav id="filters" class="filters" aria-label="Filter tasks">
+      <button type="button" data-filter="all" class="active" aria-pressed="true">All</button>
+      <button type="button" data-filter="active" aria-pressed="false">Active</button>
+      <button type="button" data-filter="completed" aria-pressed="false">Completed</button>
+    </nav>
+
+    <ul id="task-list"></ul>
+    <p id="empty" class="empty"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
